@@ -1,0 +1,88 @@
+[
+  {
+    "id": "cust-001",
+    "name": "Hiroshi Tanaka",
+    "email": "hiroshi.tanaka@example.jp",
+    "phone": "+81-90-0000-0001",
+    "createdAt": "2025-12-04T03:12:00.000Z"
+  },
+  {
+    "id": "cust-002",
+    "name": "Min-Jun Park",
+    "email": "minjun.park@example.kr",
+    "phone": "+82-10-0000-0002",
+    "createdAt": "2025-12-19T11:48:00.000Z",
+    "loyaltyTier": "silver"
+  },
+  {
+    "id": "cust-003",
+    "name": "Siti Rahayu",
+    "email": "siti.rahayu@example.id",
+    "phone": "+62-812-000-0003",
+    "createdAt": "2026-01-08T07:21:00.000Z"
+  },
+  {
+    "id": "cust-004",
+    "name": "Linh Pham",
+    "email": "linh.pham@example.vn",
+    "phone": "+84-90-000-0004",
+    "createdAt": "2026-01-22T05:55:00.000Z"
+  },
+  {
+    "id": "cust-005",
+    "name": "Wei Zhang",
+    "email": "wei.zhang@example.sg",
+    "phone": "+65-8000-0005",
+    "createdAt": "2026-02-09T09:30:00.000Z",
+    "loyaltyTier": "gold"
+  },
+  {
+    "id": "cust-006",
+    "name": "Aiko Yamamoto",
+    "email": "aiko.yamamoto@example.jp",
+    "createdAt": "2026-02-27T02:14:00.000Z"
+  },
+  {
+    "id": "cust-007",
+    "name": "Daniel Lim",
+    "email": "daniel.lim@example.sg",
+    "createdAt": "2026-03-15T08:42:00.000Z"
+  },
+  {
+    "id": "cust-008",
+    "name": "Priya Nair",
+    "email": "priya.nair@example.in",
+    "createdAt": "2026-04-03T10:05:00.000Z"
+  },
+  {
+    "id": "cust-009",
+    "name": "Joko Wijaya",
+    "createdAt": "2026-04-21T04:18:00.000Z"
+  },
+  {
+    "id": "cust-010",
+    "name": "Kenji Sato",
+    "createdAt": "2026-05-10T06:36:00.000Z"
+  },
+  {
+    "id": "cust-011",
+    "name": "Aris Tan",
+    "email": "aris.tan@example.sg",
+    "phone": "+65-8000-0011",
+    "createdAt": "2025-11-28T08:00:00.000Z",
+    "loyaltyTier": "gold",
+    "customer90dReturns": 12,
+    "customer90dReturnStores": 4,
+    "customer90dReceiptlessReturnsPct": 0.6,
+    "customer90dRefundAggregate": 940
+  },
+  {
+    "id": "cust-012",
+    "name": "Ananya Sharma",
+    "email": "ananya.sharma@example.in",
+    "phone": "+91-90-0000-0012",
+    "createdAt": "2026-03-02T05:15:00.000Z",
+    "crossStoreFlag": true,
+    "currencyMismatchFlag": true
+  }
+]

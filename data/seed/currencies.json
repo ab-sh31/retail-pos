@@ -1,0 +1,130 @@
+[
+  {
+    "code": "USD",
+    "symbol": "$",
+    "name": "US Dollar",
+    "country": "United States",
+    "decimalDigits": 2,
+    "ratePerUSD": 1
+  },
+  {
+    "code": "EUR",
+    "symbol": "€",
+    "name": "Euro",
+    "country": "Eurozone",
+    "decimalDigits": 2,
+    "ratePerUSD": 0.92
+  },
+  {
+    "code": "GBP",
+    "symbol": "£",
+    "name": "Pound Sterling",
+    "country": "United Kingdom",
+    "decimalDigits": 2,
+    "ratePerUSD": 0.79
+  },
+  {
+    "code": "JPY",
+    "symbol": "¥",
+    "name": "Japanese Yen",
+    "country": "Japan",
+    "decimalDigits": 0,
+    "ratePerUSD": 150
+  },
+  {
+    "code": "CNY",
+    "symbol": "¥",
+    "name": "Chinese Yuan Renminbi",
+    "country": "China",
+    "decimalDigits": 2,
+    "ratePerUSD": 7.20
+  },
+  {
+    "code": "INR",
+    "symbol": "₹",
+    "name": "Indian Rupee",
+    "country": "India",
+    "decimalDigits": 2,
+    "ratePerUSD": 83
+  },
+  {
+    "code": "SGD",
+    "symbol": "S$",
+    "name": "Singapore Dollar",
+    "country": "Singapore",
+    "decimalDigits": 2,
+    "ratePerUSD": 1.35
+  },
+  {
+    "code": "KRW",
+    "symbol": "₩",
+    "name": "South Korean Won",
+    "country": "South Korea",
+    "decimalDigits": 0,
+    "ratePerUSD": 1350
+  },
+  {
+    "code": "HKD",
+    "symbol": "HK$",
+    "name": "Hong Kong Dollar",
+    "country": "Hong Kong",
+    "decimalDigits": 2,
+    "ratePerUSD": 7.80
+  },
+  {
+    "code": "TWD",
+    "symbol": "NT$",
+    "name": "New Taiwan Dollar",
+    "country": "Taiwan",
+    "decimalDigits": 2,
+    "ratePerUSD": 31.50
+  },
+  {
+    "code": "IDR",
+    "symbol": "Rp",
+    "name": "Indonesian Rupiah",
+    "country": "Indonesia",
+    "decimalDigits": 0,
+    "ratePerUSD": 15700
+  },
+  {
+    "code": "MYR",
+    "symbol": "RM",
+    "name": "Malaysian Ringgit",
+    "country": "Malaysia",
+    "decimalDigits": 2,
+    "ratePerUSD": 4.65
+  },
+  {
+    "code": "THB",
+    "symbol": "฿",
+    "name": "Thai Baht",
+    "country": "Thailand",
+    "decimalDigits": 2,
+    "ratePerUSD": 35
+  },
+  {
+    "code": "PHP",
+    "symbol": "₱",
+    "name": "Philippine Peso",
+    "country": "Philippines",
+    "decimalDigits": 2,
+    "ratePerUSD": 56
+  },
+  {
+    "code": "VND",
+    "symbol": "₫",
+    "name": "Vietnamese Dong",
+    "country": "Vietnam",
+    "decimalDigits": 0,
+    "ratePerUSD": 24500
+  },
+  {
+    "code": "AUD",
+    "symbol": "A$",
+    "name": "Australian Dollar",
+    "country": "Australia",
+    "decimalDigits": 2,
+    "ratePerUSD": 1.52
+  }
+]

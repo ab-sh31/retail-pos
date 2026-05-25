@@ -1,0 +1,82 @@
+[
+  {
+    "id": "snacks-confectionery",
+    "name": "Snacks & Confectionery",
+    "description": "Biscuits, chocolate, savoury crackers — the highest-velocity impulse aisle in APAC convenience and supermarket formats.",
+    "taxRate": 0.05,
+    "returnWindowDays": 7,
+    "sortOrder": 1
+  },
+  {
+    "id": "beverages",
+    "name": "Beverages",
+    "description": "Bottled tea, soft drinks, isotonic and probiotic drinks — ready-to-drink dominates APAC in-store beverage sales.",
+    "taxRate": 0.05,
+    "returnWindowDays": 7,
+    "sortOrder": 2
+  },
+  {
+    "id": "instant-food",
+    "name": "Instant & Convenience Food",
+    "description": "Instant noodles, cup ramen, microwave meals — a staple SKU set in APAC convenience and grocery stores.",
+    "taxRate": 0.05,
+    "returnWindowDays": 14,
+    "sortOrder": 3
+  },
+  {
+    "id": "beauty-skincare",
+    "name": "Beauty & Skincare",
+    "description": "K-beauty and J-beauty skincare plus colour cosmetics — the breakout APAC category of the last decade.",
+    "taxRate": 0.10,
+    "returnWindowDays": 30,
+    "sortOrder": 4
+  },
+  {
+    "id": "personal-care",
+    "name": "Personal Care & Hygiene",
+    "description": "Oral, hair, body and feminine care — daily-replenishment SKUs that anchor the household basket.",
+    "taxRate": 0.08,
+    "returnWindowDays": 30,
+    "sortOrder": 5
+  },
+  {
+    "id": "health-wellness",
+    "name": "Health & Wellness",
+    "description": "OTC analgesics, lozenges, vitamins and traditional remedies — strong walk-in pharmacy and convenience volume across APAC.",
+    "taxRate": 0.00,
+    "returnWindowDays": 14,
+    "sortOrder": 6
+  },
+  {
+    "id": "mobile-accessories",
+    "name": "Mobile Accessories",
+    "description": "Cables, chargers, screen protectors, cases and earbuds — the second-largest electronics-adjacent in-store category in APAC.",
+    "taxRate": 0.10,
+    "returnWindowDays": 30,
+    "sortOrder": 7
+  },
+  {
+    "id": "home-household",
+    "name": "Home & Household",
+    "description": "Tissues, cling wrap, batteries, cleaners — high-frequency household replenishment items.",
+    "taxRate": 0.08,
+    "returnWindowDays": 60,
+    "sortOrder": 8
+  },
+  {
+    "id": "mother-baby",
+    "name": "Mother & Baby",
+    "description": "Diapers, infant formula, baby wipes and bottles — one of the strongest-growing in-store categories in APAC.",
+    "taxRate": 0.00,
+    "returnWindowDays": 30,
+    "sortOrder": 9
+  },
+  {
+    "id": "stationery",
+    "name": "Stationery",
+    "description": "Pens, highlighters, notebooks — steady office and back-to-school volume across the region.",
+    "taxRate": 0.08,
+    "returnWindowDays": 60,
+    "sortOrder": 10
+  }
+]

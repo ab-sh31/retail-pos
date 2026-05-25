@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+ * retail-pos design tokens — cashier-first surface (CONTEXT.md §15)
+ * Shape tokens borrowed from DESIGN.md (pill buttons, soft card/modal radius).
+ * Every color is a CSS variable so dark theme is a first-class swap, not a
+ * hardcoded Tailwind `dark:` reach.
+ * ------------------------------------------------------------------------- */
+
+:root {
+  /* Surfaces */
+  --surface: #ffffff;
+  --surface-soft: #f4f4f5;
+  --surface-strong: #e4e4e7;
+
+  /* Ink (text) */
+  --ink: #111113;
+  --ink-soft: #52525b;
+  --ink-muted: #71717a;
+
+  /* Lines */
+  --hairline: #e4e4e7;
+
+  /* Accent — the ONE color allowed on primary CTAs / chrome */
+  --accent: #2563eb;
+  --accent-press: #1d4ed8;
+
+  /* Verdicts — ONLY on the verdict card and its matching action pill */
+  --verdict-ok: #15803d;
+  --verdict-review: #b45309;
+  --verdict-block: #b91c1c;
+
+  /* Shape — borrowed from DESIGN.md, scoped to where we actually need it */
+  --radius-pill: 9999px;   /* Button (all sizes) */
+  --radius-card: 16px;     /* Verdict card — the brand moment */
+  --radius-modal: 12px;    /* Modal panels */
+
+  /* Elevation — reserved. Chrome stays flat (hairline borders only). */
+  --shadow-e3: 0 6px 24px -8px rgba(17, 17, 19, 0.18),
+               0 2px 6px -2px rgba(17, 17, 19, 0.08);
+  --shadow-e4: 0 18px 48px -12px rgba(17, 17, 19, 0.28),
+               0 4px 12px -4px rgba(17, 17, 19, 0.12);
+}
+
+:root.dark,
+.dark {
+  --surface: #0a0a0c;
+  --surface-soft: #15151a;
+  --surface-strong: #1f1f25;
+
+  --ink: #f4f4f5;
+  --ink-soft: #a1a1aa;
+  --ink-muted: #71717a;
+
+  --hairline: #27272a;
+
+  --accent: #3b82f6;
+  --accent-press: #2563eb;
+
+  --verdict-ok: #22c55e;
+  --verdict-review: #f59e0b;
+  --verdict-block: #ef4444;
+
+  --shadow-e3: 0 6px 24px -8px rgba(0, 0, 0, 0.6),
+               0 2px 6px -2px rgba(0, 0, 0, 0.4);
+  --shadow-e4: 0 18px 48px -12px rgba(0, 0, 0, 0.72),
+               0 4px 12px -4px rgba(0, 0, 0, 0.5);
+}
+
+/* Map CSS variables into Tailwind v4's theme so utility classes resolve.
+ * Naming intentionally mirrors the token names so `bg-surface`, `text-ink`,
+ * `border-hairline`, `bg-accent`, `text-verdict-ok` etc. all work. */
+@theme {
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-surface-strong: var(--surface-strong);
+
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-muted: var(--ink-muted);
+
+  --color-hairline: var(--hairline);
+
+  --color-accent: var(--accent);
+  --color-accent-press: var(--accent-press);
+
+  --color-verdict-ok: var(--verdict-ok);
+  --color-verdict-review: var(--verdict-review);
+  --color-verdict-block: var(--verdict-block);
+
+  --radius-pill: var(--radius-pill);
+  --radius-card: var(--radius-card);
+  --radius-modal: var(--radius-modal);
+
+  --shadow-e3: var(--shadow-e3);
+  --shadow-e4: var(--shadow-e4);
+
+  /* System font stack — no web font loading. Cashier hardware varies; system
+   * fonts render fastest and avoid FOUT on a register surface. */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica,
+    Arial, sans-serif;
+}
+
+body {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Tabular numerals — applied to every money display so columns of prices
+ * line up. CONTEXT.md §15: "Numerals are kingmakers." */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
